@@ -119,7 +119,7 @@ Fixora brings car owners and maintenance services together in one place. Custome
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**Athar**](https://github.com/MOHAMED54353/Athar) | Premium fashion brand experience | React, JavaScript |
-| [**SADAQAT | صَدَقات**](https://github.com/MOHAMED54353/SADAQAT-Islamic-Charity) | Islamic-platform | React, vite, JavaScript |
+| [**SADAQAT \| صَدَقات**](https://github.com/MOHAMED54353/SADAQAT-Islamic-Charity) | Islamic charity platform | React, Vite, JavaScript |
 | [**My-Portfolio**](https://github.com/MOHAMED54353/My-Portfolio) | Personal portfolio built with React | React, JavaScript |
 
 ---
